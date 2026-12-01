@@ -1,3 +1,5 @@
+[![arckhe-pet360 — ARCKHÉ AI](capa/capa.png)](https://linnoff88-dev.github.io/arckhe-pet360/)
+
 <p align="center">
   <img src="ref/photo_5118356803921054612_y.jpg" alt="Pet360 - Sistema Completo de Gestao para Negocios Pet" width="100%"/>
 </p>
@@ -179,63 +181,63 @@ Encontre cuidadores de confianca:
 
 ```
 pet360/
-â”œâ”€â”€ apps/
-â”‚   â”œâ”€â”€ api/                    # Backend NestJS
-â”‚   â”‚   â”œâ”€â”€ prisma/
-â”‚   â”‚   â”‚   â”œâ”€â”€ schema.prisma   # Modelo de dados
-â”‚   â”‚   â”‚   â””â”€â”€ seed.ts         # Dados iniciais
-â”‚   â”‚   â””â”€â”€ src/
-â”‚   â”‚       â”œâ”€â”€ modules/        # Modulos do sistema
-â”‚   â”‚       â”‚   â”œâ”€â”€ auth/       # Autenticacao
-â”‚   â”‚       â”‚   â”œâ”€â”€ tutors/     # Tutores
-â”‚   â”‚       â”‚   â”œâ”€â”€ pets/       # Pets
-â”‚   â”‚       â”‚   â”œâ”€â”€ appointments/ # Agendamentos
-â”‚   â”‚       â”‚   â”œâ”€â”€ vaccines/   # Vacinas
-â”‚   â”‚       â”‚   â”œâ”€â”€ medical-records/ # Prontuarios
-â”‚   â”‚       â”‚   â”œâ”€â”€ boarding/   # Hospedagem
-â”‚   â”‚       â”‚   â”œâ”€â”€ adoption/   # Adocao
-â”‚   â”‚       â”‚   â”œâ”€â”€ products/   # Produtos
-â”‚   â”‚       â”‚   â”œâ”€â”€ sales/      # Vendas
-â”‚   â”‚       â”‚   â”œâ”€â”€ cash-register/ # Caixa
-â”‚   â”‚       â”‚   â”œâ”€â”€ analytics/  # Metricas
-â”‚   â”‚       â”‚   â”œâ”€â”€ whatsapp/   # Integracao WhatsApp
-â”‚   â”‚       â”‚   â”œâ”€â”€ marketplace/ # Marketplace
-â”‚   â”‚       â”‚   â””â”€â”€ pet-sitters/ # Pet Sitters
-â”‚   â”‚       â””â”€â”€ common/         # Guards, decorators, etc
-â”‚   â”‚
-â”‚   â””â”€â”€ web/                    # Frontend Next.js
-â”‚       â””â”€â”€ src/
-â”‚           â”œâ”€â”€ app/            # App Router
-â”‚           â”‚   â”œâ”€â”€ (auth)/     # Paginas publicas
-â”‚           â”‚   â”‚   â”œâ”€â”€ login/
-â”‚           â”‚   â”‚   â””â”€â”€ register/
-â”‚           â”‚   â””â”€â”€ (dashboard)/ # Area logada
-â”‚           â”‚       â””â”€â”€ dashboard/
-â”‚           â”‚           â”œâ”€â”€ tutores/
-â”‚           â”‚           â”œâ”€â”€ pets/
-â”‚           â”‚           â”œâ”€â”€ agenda/
-â”‚           â”‚           â”œâ”€â”€ prontuarios/
-â”‚           â”‚           â”œâ”€â”€ vacinas/
-â”‚           â”‚           â”œâ”€â”€ hospedagem/
-â”‚           â”‚           â”œâ”€â”€ adocao/
-â”‚           â”‚           â”œâ”€â”€ produtos/
-â”‚           â”‚           â”œâ”€â”€ vendas/
-â”‚           â”‚           â”œâ”€â”€ financeiro/
-â”‚           â”‚           â”œâ”€â”€ analytics/
-â”‚           â”‚           â”œâ”€â”€ whatsapp/
-â”‚           â”‚           â””â”€â”€ configuracoes/
-â”‚           â”œâ”€â”€ components/
-â”‚           â”‚   â””â”€â”€ ui/         # Componentes shadcn
-â”‚           â”œâ”€â”€ hooks/          # Custom hooks
-â”‚           â””â”€â”€ lib/            # Utilitarios
-â”‚
-â”œâ”€â”€ packages/
-â”‚   â””â”€â”€ shared/                 # Tipos compartilhados
-â”‚
-â”œâ”€â”€ docker-compose.yml          # Producao
-â”œâ”€â”€ docker-compose.dev.yml      # Desenvolvimento
-â”œâ”€â”€ docker-compose.prod.yml     # Producao com SSL
-â””â”€â”€ nginx.conf                  # Proxy reverso
+├── apps/
+│   ├── api/                    # Backend NestJS
+│   │   ├── prisma/
+│   │   │   ├── schema.prisma   # Modelo de dados
+│   │   │   └── seed.ts         # Dados iniciais
+│   │   └── src/
+│   │       ├── modules/        # Modulos do sistema
+│   │       │   ├── auth/       # Autenticacao
+│   │       │   ├── tutors/     # Tutores
+│   │       │   ├── pets/       # Pets
+│   │       │   ├── appointments/ # Agendamentos
+│   │       │   ├── vaccines/   # Vacinas
+│   │       │   ├── medical-records/ # Prontuarios
+│   │       │   ├── boarding/   # Hospedagem
+│   │       │   ├── adoption/   # Adocao
+│   │       │   ├── products/   # Produtos
+│   │       │   ├── sales/      # Vendas
+│   │       │   ├── cash-register/ # Caixa
+│   │       │   ├── analytics/  # Metricas
+│   │       │   ├── whatsapp/   # Integracao WhatsApp
+│   │       │   ├── marketplace/ # Marketplace
+│   │       │   └── pet-sitters/ # Pet Sitters
+│   │       └── common/         # Guards, decorators, etc
+│   │
+│   └── web/                    # Frontend Next.js
+│       └── src/
+│           ├── app/            # App Router
+│           │   ├── (auth)/     # Paginas publicas
+│           │   │   ├── login/
+│           │   │   └── register/
+│           │   └── (dashboard)/ # Area logada
+│           │       └── dashboard/
+│           │           ├── tutores/
+│           │           ├── pets/
+│           │           ├── agenda/
+│           │           ├── prontuarios/
+│           │           ├── vacinas/
+│           │           ├── hospedagem/
+│           │           ├── adocao/
+│           │           ├── produtos/
+│           │           ├── vendas/
+│           │           ├── financeiro/
+│           │           ├── analytics/
+│           │           ├── whatsapp/
+│           │           └── configuracoes/
+│           ├── components/
+│           │   └── ui/         # Componentes shadcn
+│           ├── hooks/          # Custom hooks
+│           └── lib/            # Utilitarios
+│
+├── packages/
+│   └── shared/                 # Tipos compartilhados
+│
+├── docker-compose.yml          # Producao
+├── docker-compose.dev.yml      # Desenvolvimento
+├── docker-compose.prod.yml     # Producao com SSL
+└── nginx.conf                  # Proxy reverso
 ```
 
 ---
@@ -252,7 +254,7 @@ pet360/
 
 ```bash
 # 1. Clone o repositorio
-git clone https://github.com/linnoff88-dev/pet360.git
+git clone https://github.com/linnoff88-dev/arckhe-pet360.git
 cd pet360
 
 # 2. Inicie a infraestrutura (PostgreSQL + Redis)
@@ -302,7 +304,7 @@ Senha: admin123
 
 ```bash
 # 1. Clone o repositorio no servidor
-git clone https://github.com/linnoff88-dev/pet360.git
+git clone https://github.com/linnoff88-dev/arckhe-pet360.git
 cd pet360
 
 # 2. Configure as variaveis de ambiente
@@ -637,7 +639,7 @@ O dashboard de Analytics fornece metricas em tempo real:
 
 ## Suporte
 
-- **Issues**: [GitHub Issues](https://github.com/linnoff88-dev/pet360/issues)
+- **Issues**: [GitHub Issues](https://github.com/linnoff88-dev/arckhe-pet360/issues)
 - **Email**: suporte@pet360.com.br
 
 ---
@@ -651,7 +653,3 @@ Este projeto esta licenciado sob a licenca MIT. Veja o arquivo [LICENSE](LICENSE
 <p align="center">
   Desenvolvido com paixao pelos pets
 </p>
-
----
-
-Projeto  - ARCKHÉe
