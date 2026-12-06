@@ -1,4 +1,4 @@
-[![arckhe-pet360 — ARCKHÉ AI](capa/capa.png)](https://linnoff88-dev.github.io/arckhe-pet360/)
+[![arckhe-pet360 — ARCKHÉ AI](capa/capa.png)](https://linnoff88-dev.github.io/arckhe-pet360/guia/)
 
 <p align="center">
   <img src="ref/photo_5118356803921054612_y.jpg" alt="Pet360 - Sistema Completo de Gestao para Negocios Pet" width="100%"/>
